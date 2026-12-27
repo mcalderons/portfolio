@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PeraPerApp — Miki Calderón</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=46">
+<script src="js/vt.js?v=6"></script>
+<script src="js/reveal.js?v=2"></script>
+<script src="js/i18n-es.js?v=22"></script>
+<script src="js/main.js?v=4"></script>
+<script src="js/fx.js?v=2"></script>
+</head>
+<body class="pera-case">
+<main>
+<!-- Hero: shares view-transition names with the Work thumbnail -->
+<section class="hero pera-hero vt-cover" data-case="peraperapp"><div class="hero-in">
+  <a class="back" data-vt-line href="work.html" data-t>←  Back</a>
+  <div class="hero-copy">
+    <img class="logo vt-logo" src="img/peraperapp/logo-sello.svg" alt="PeraPerApp">
+    <h1 data-vt-line data-t>Japanese practice,<br>
+beyond the <span class="accent">classroom</span>.</h1>
+    <p data-vt-line data-t>PeraPerApp is a web app to practise Japanese vocabulary and kanji through games. A side project, designed and built with AI as part of the team.</p>
+  </div>
+  <div class="hero-stage">
+    <img class="px phone p-menu vt-menu" src="img/peraperapp/phone-juegos.png?v=2" alt="PeraPerApp games screen">
+    <img class="px phone p-recetas vt-recetas" src="img/peraperapp/phone-kanji.png?v=2" alt="PeraPerApp kanji game screen">
+    <img class="px phone p-dash vt-dash" src="img/peraperapp/phone-inicio.png" alt="PeraPerApp home screen">
+  </div>
+</div></section>
+
+<div class="page">
+<div class="meta-wrap"><div class="meta-row">
+  <div><span class="label-s" data-t>Role</span><b data-t>Product designer — research, UX &amp; UI</b></div>
+  <div><span class="label-s" data-t>Platform</span><b data-t>Responsive web app · React, Tailwind &amp; shadcn/ui</b></div>
+  <div><span class="label-s" data-t>Year</span><b>2026</b></div>
+  <div><span class="label-s" data-t>Tools</span><b>Figma · Claude Code · Visual Studio Code</b></div>
+  <div><span class="label-s" data-t>Try it</span><b><a href="https://peraperapp.netlify.app/" target="_blank" rel="noopener">PeraPerApp ↗</a></b></div>
+</div></div>
+
+<section class="sec">
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>01</b><span data-t>— The problem</span></div>
+<h2 class="h2" data-t>Flashcards come <span class="acc">empty</span></h2></div><p class="side" data-t>I study Japanese at an academy, and class hours alone are not enough to make it stick. I wanted to keep practising in the gaps of the day.</p></div>
+<div class="body2"><div class="big-stat"><b>0</b><span data-t>cards ready to study when you open most flashcard apps</span></div>
+<div class="rows"><div class="rowx"><span class="k" data-t>Need</span><p data-t>Practise the vocabulary and kanji from class in short sessions, on the phone.</p></div><div class="rowx"><span class="k" data-t>Friction</span><p data-t>Flashcard apps help me memorise and they work well for me, but they arrive empty. Typing every word in by hand is slow and tedious.</p></div><div class="rowx"><span class="k" data-t>Goal</span><p data-t>An app that opens ready to study, with what I am learning in class and what the exam asks for.</p></div></div></div>
+</section>
+<section class="sec">
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>02</b><span data-t>— The proposal</span></div>
+<h2 class="h2" data-t>Load it once, <span class="acc">play</span> every day</h2></div><p class="side" data-t>I gathered the vocabulary and kanji from the JLPT (Nōken) study lists and from Marugoto, the textbook we use in class, and built the app around them.</p></div>
+<div class="stats"><div class="stat"><b data-t>6,800</b><span data-t>JLPT words, from level N5 to N1</span></div><div class="stat"><b data-t>1,900</b><span data-t>words from the Marugoto books, A1 to A2</span></div><div class="stat"><b>180+</b><span data-t>kanji with their meaning and readings</span></div><div class="stat"><b>4</b><span data-t>games, so practising never feels the same</span></div></div>
+<div class="cards"><article class="card"><span class="num">01</span><h3 data-t>Vibe designing</h3><p data-t>I describe the intention, explore options with Claude straight on the Figma canvas, then judge and refine them by hand.</p></article><article class="card"><span class="num">02</span><h3 data-t>Vibe coding</h3><p data-t>Claude Code, inside Visual Studio Code, turns the designs into React components. I review every change in the browser.</p></article><article class="card"><span class="num">03</span><h3 data-t>One loop</h3><p data-t>Figma and code feed each other: an idea can start in either and be corrected in the other. Netlify publishes each update.</p></article></div>
+<div class="rowx"><span class="k" data-t>My part</span><p data-t>Deciding what to build, judging the result and iterating. AI speeds up the making, not the choosing.</p></div>
+</section>
+<section class="sec">
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>03</b><span data-t>— First release</span></div>
+<h2 class="h2" data-t>Working first, <span class="acc">pretty</span> later</h2></div><p class="side" data-t>The first version covered the essentials: a flashcard quiz, vocabulary and kanji lists, and progress saved on the device.</p></div>
+<div class="screens"><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-home.png?v=2" alt="Home" data-alt-es="Inicio" loading="lazy"></div><span class="k" data-t>Start</span><h3 data-t>Home</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-setup.png?v=2" alt="Game setup" data-alt-es="Configuración" loading="lazy"></div><span class="k" data-t>Set up</span><h3 data-t>Game setup</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-question.png?v=2" alt="Question" data-alt-es="Pregunta" loading="lazy"></div><span class="k" data-t>Play</span><h3 data-t>Question</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-answer.png?v=2" alt="Answer" data-alt-es="Respuesta" loading="lazy"></div><span class="k" data-t>Feedback</span><h3 data-t>Answer</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-vocab.png?v=2" alt="Vocabulary" data-alt-es="Vocabulario" loading="lazy"></div><span class="k" data-t>Look up</span><h3 data-t>Vocabulary</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/v1-kanji.png?v=2" alt="Kanji list" data-alt-es="Lista de kanji" loading="lazy"></div><span class="k" data-t>Look up</span><h3 data-t>Kanji list</h3></div></div>
+<div class="rowx"><span class="k" data-t>What was missing</span><p data-t>It worked, but it looked like any component library demo: a flag emoji for a logo, no identity and only one way to practise.</p></div>
+</section>
+<section class="sec">
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>04</b><span data-t>— Brand</span></div>
+<h2 class="h2" data-t>A pear, a seal and a <span class="acc">sound</span></h2></div><p class="side" data-t>The redesign gave the app a character of its own, borrowing from Japanese print: Hanafuda cards and the hanko seal.</p></div>
+<div class="body2"><div class="rows"><div class="rowx"><span class="k" data-t>Name</span><p data-t>Pera-pera (ペラペラ) is how Japanese describes speaking a language fluently. Pera is also “pear” in Spanish, so a little pear became the mascot.</p></div><div class="rowx"><span class="k" data-t="Mark (seal)">Mark</span><p data-t>A hanko, the personal seal used in Japan to sign: the katakana ペラ drawn inside a circle. A signature that says this one is mine.</p></div><div class="rowx"><span class="k" data-t>Type</span><p data-t>Share for the wordmark, Shippori Mincho for headings and Inter for everything you read.</p></div><div class="rowx"><span class="k" data-t>Colour</span><p data-t>Washi paper, sumi ink, beni red, yamabuki yellow, matsu green and fuji purple, taken from Hanafuda playing cards.</p></div></div>
+<div class="splash pera-splash" role="img" aria-label="PeraPerApp hanko seal"><img src="img/peraperapp/logo-sello.svg" alt=""></div></div>
+</section>
+<section class="sec" data-nozoom>
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>05</b><span data-t>— Design system</span></div>
+<h2 class="h2" data-t>From defaults to a <span class="acc">Hanafuda</span> deck</h2></div><p class="side" data-t>Tokens and components built in Figma and published as a library, so screens in design and code share the same names and values.</p></div>
+<div class="inspo"><div class="fan"><img src="img/peraperapp/cards-fan.svg" alt="Three Hanafuda cards" data-alt-es="Tres cartas Hanafuda" width="266" height="300" loading="lazy"></div>
+<div class="txt"><span class="eyebrow" data-t>The inspiration</span><h3 data-t>Drawn from a Japanese card deck</h3><p class="body-l" data-t>Hanafuda are traditional Japanese playing cards: 48 of them, one flower for each month of the year. The interface takes its cues from the deck: washi paper backgrounds, ink outlines with hard shadows, the red, yellow, green and purple of the illustrations, and Shippori Mincho for Japanese words and headings.</p><p class="credit" data-t>Card art by <a href="https://commons.wikimedia.org/wiki/Category:SVG_Hanafuda" target="_blank" rel="noopener">Louie Mantia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, adapted.</p></div></div>
+<div class="stats"><div class="stat"><b>54</b><span data-t>tokens for colour, the Hanafuda palette, spacing and shape</span></div><div class="stat"><b>24</b><span data-t>components, from the top bar to the game cards</span></div><div class="stat"><b>47</b><span data-t>variants covering states, sizes and menus</span></div><div class="stat"><b>2</b><span data-t>themes, light and dark, across every screen</span></div></div>
+<div class="panel ds-panel"><img src="img/peraperapp/ds-light.png" alt="Composition of PeraPerApp UI kit components" width="1312" height="900" loading="lazy"></div>
+<div class="rowx"><span class="k" data-t>In practice</span><p data-t>Each new game asked for new pieces. They went into the library first and then into the screens, which kept four different games feeling like one app.</p></div>
+</section>
+<section class="sec solution">
+<div class="sec-header"><div class="title"><div class="eyebrow"><b>06</b><span data-t>— The solution</span></div>
+<h2 class="h2" data-t>Four games, one <span class="acc">habit</span></h2></div><p class="side" data-t>Pick a book and a level, play a short round and see what still needs work. No account, nothing to type in.</p></div>
+<p class="sub-h" data-t>The games</p>
+<div class="screens games"><div class="screen"><div class="shot"><img src="img/peraperapp/screens/cards.png?v=2" alt="Study cards" data-alt-es="Tarjetas de estudio" loading="lazy"></div><span class="k" data-t>Flashcards</span><h3 data-t>Study cards</h3><p data-t>See a word and choose its meaning, with kana or rōmaji and a focus on the ones you miss most.</p></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/impostor.png?v=2" alt="Kanji impostor" data-alt-es="Kanji impostor" loading="lazy"></div><span class="k" data-t>Kanji</span><h3 data-t>Kanji impostor</h3><p data-t>Two look-alike characters, one right answer. It trains the eye for small differences.</p></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/listen.png?v=2" alt="Listen and write" data-alt-es="Escucha y escribe" loading="lazy"></div><span class="k" data-t>Listening</span><h3 data-t>Listen and write</h3><p data-t>Hear the word and build it syllable by syllable, with difficulty levels.</p></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/run.png?v=2" alt="Run and choose" data-alt-es="Corre y elige" loading="lazy"></div><span class="k" data-t>Arcade</span><h3 data-t>Run and choose</h3><p data-t>The pear runs towards three doors: move it through the one with the right word.</p></div></div>
+<div class="more"><p class="sub-h" data-t>Around the games</p><div class="screens" style="margin-top:24px"><div class="screen"><div class="shot"><img src="img/peraperapp/screens/home.png?v=2" alt="Home" data-alt-es="Inicio" loading="lazy"></div><span class="k" data-t>Start</span><h3 data-t>Home</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/games.png?v=2" alt="Games" data-alt-es="Juegos" loading="lazy"></div><span class="k" data-t>Play</span><h3 data-t>Games</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/vocab.png?v=2" alt="Vocabulary" data-alt-es="Vocabulario" loading="lazy"></div><span class="k" data-t>Look up</span><h3 data-t>Vocabulary</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/kanji-list.png?v=2" alt="Kanji list" data-alt-es="Lista de kanji" loading="lazy"></div><span class="k" data-t>Look up</span><h3 data-t>Kanji list</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/progress.png?v=2" alt="Progress" data-alt-es="Progreso" loading="lazy"></div><span class="k" data-t>Track</span><h3 data-t>Progress</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/settings.png?v=2" alt="Settings" data-alt-es="Ajustes" loading="lazy"></div><span class="k" data-t>Manage</span><h3 data-t>Settings</h3></div></div></div>
+<div class="more"><p class="sub-h" data-t>Dark mode</p><div class="screens" style="margin-top:24px"><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-home.png?v=2" alt="Home" data-alt-es="Inicio" loading="lazy"></div><span class="k" data-t>Start</span><h3 data-t>Home</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-games.png?v=2" alt="Games" data-alt-es="Juegos" loading="lazy"></div><span class="k" data-t>Play</span><h3 data-t>Games</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-cards.png?v=2" alt="Study cards" data-alt-es="Tarjetas de estudio" loading="lazy"></div><span class="k" data-t>Flashcards</span><h3 data-t>Study cards</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-impostor.png?v=2" alt="Kanji impostor" data-alt-es="Kanji impostor" loading="lazy"></div><span class="k" data-t>Kanji</span><h3 data-t>Kanji impostor</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-vocab.png?v=2" alt="Vocabulary" data-alt-es="Vocabulario" loading="lazy"></div><span class="k" data-t>Look up</span><h3 data-t>Vocabulary</h3></div><div class="screen"><div class="shot"><img src="img/peraperapp/screens/dark-progress.png?v=2" alt="Progress" data-alt-es="Progreso" loading="lazy"></div><span class="k" data-t>Track</span><h3 data-t>Progress</h3></div></div></div>
+</section>
+<div class="back-end"><a class="back-link" href="work.html" data-t>←  Back</a></div>
+</div>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="contact-in">
+    <div class="body">
+      <div class="eyebrow"><b>07</b><span data-t>— Contact</span></div>
+      <p class="display-xl" data-t>Let's make complex<br>
+things feel <span class="acc">simple</span>.</p>
+      <div class="contact-row">
+        <div class="mail"><span data-t>Write me</span><a href="mailto:miki.calde1@gmail.com">miki.calde1@gmail.com</a></div>
+        <div class="ctas">
+          <a class="btn accent" href="cv/Miki-Calderon-CV.pdf" download><span data-t>Download CV</span><span class="ico arrow"></span></a>
+          <a class="t" href="https://www.linkedin.com/in/mikicalde/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="t" href="https://www.behance.net/mikicalde" target="_blank" rel="noopener">Behance ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>© 2026 Miki Calderón Silos</span><span>Vilanova i la Geltrú · Barcelona</span><span>mcalderons.com</span><span data-t>Designed in Figma · Built with care</span></div>
+  </div>
+</footer>
+<script src="js/lightbox.js?v=5"></script>
+</body>
+</html>
